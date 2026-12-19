@@ -133,7 +133,7 @@ Escolha o jogo na tela **Início** ou deixe no modo **🤖 Automático**: o prog
 >
 > 🔄 **Atualizações:** quando sair uma versão nova, o programa **avisa** e só atualiza **se você permitir**. Em **Sobre ➜ 🔄 Verificar atualizações** você confere a qualquer hora a sua versão, a build e a data.
 >
-> 🔑 Depois de instalar: abra pelo atalho, vá em ⚙️ **Ajustes**, cole a sua chave grátis do Gemini e entre na pista. 🏎️💨
+> 🔑 Depois de instalar: abra pelo atalho **ARE** 🏁 da área de trabalho, vá em ⚙️ **Ajustes**, cole a sua chave grátis do Gemini e entre na pista. 🏎️💨
 
 ---
 

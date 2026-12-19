@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/img/banner.png" alt="AI Race Engineer" width="100%"></p>
+<p align="center"><img src="docs/img/banner.png" alt="Sim Race Professor" width="100%"></p>
 
-<h1 align="center">🏁 AI Race Engineer 🎧🏎️💨</h1>
+<h1 align="center">🏁 Sim Race Professor 🎧🏎️💨</h1>
 
 <p align="center">
   <b>Seu engenheiro de corrida com inteligência artificial, em português 🇧🇷</b><br>
@@ -19,11 +19,11 @@
 </p>
 
 <p align="center">
-  👨‍💻 Criado por <b>Nikolas de Barros #607</b> · 🤝 Parcerias e devs: <a href="mailto:airacengineer@gmail.com">airacengineer@gmail.com</a>
+  👨‍💻 Criado por <b>Nikolas de Barros #607</b> · 🤝 Parcerias e devs: <a href="mailto:simraceprofessor@gmail.com">simraceprofessor@gmail.com</a> · ▶️ <a href="https://www.youtube.com/@racingprofessor">YouTube</a>
 </p>
 
 > [!IMPORTANT]
-> 🚧 **Em desenvolvimento.** O AI Race Engineer está sendo testado na pista, simulador por simulador. **Ainda não há download.** Esta página mostra o que ele já faz e é atualizada a cada recurso validado. ⭐ Acompanhe por aqui! [Veja o progresso 👇](#-download)
+> 🚧 **Em desenvolvimento.** O Sim Race Professor está sendo testado na pista, simulador por simulador. **Ainda não há download.** Esta página mostra o que ele já faz e é atualizada a cada recurso validado. ⭐ Acompanhe por aqui! [Veja o progresso 👇](#-download)
 
 ![Tela inicial](docs/img/inicio.png)
 
@@ -123,17 +123,17 @@ Escolha o jogo na tela **Início** ou deixe no modo **🤖 Automático**: o prog
 | 🟢 Assetto Corsa EVO | 55% | 🔜 próximo |
 | 📦 Instalador | 0% | ⏳ depois dos testes |
 
-> Quando todos estiverem validados, o **instalador para Windows 10/11** aparece aqui. Quer testar antes ou ajudar? 📧 **[airacengineer@gmail.com](mailto:airacengineer@gmail.com)**
+> Quando todos estiverem validados, o **instalador para Windows 10/11** aparece aqui. Quer testar antes ou ajudar? 📧 **[simraceprofessor@gmail.com](mailto:simraceprofessor@gmail.com)**
 
 ---
 
 ## 📦 Instalação
 
-> 🪟 **Sem complicação:** o AI Race Engineer vai sair **pronto para Windows 10 e 11**, com **instalador** (próximo, próximo, concluir ✅). Você **não precisa instalar Python** nem nenhum outro programa de programação.
+> 🪟 **Sem complicação:** o Sim Race Professor vai sair **pronto para Windows 10 e 11**, com **instalador** (próximo, próximo, concluir ✅). Você **não precisa instalar Python** nem nenhum outro programa de programação.
 >
 > 🔄 **Atualizações:** quando sair uma versão nova, o programa **avisa** e só atualiza **se você permitir**. Em **Sobre ➜ 🔄 Verificar atualizações** você confere a qualquer hora a sua versão, a build e a data.
 >
-> 🔑 Depois de instalar: abra pelo atalho **ARE** 🏁 da área de trabalho, vá em ⚙️ **Ajustes**, cole a sua chave grátis do Gemini e entre na pista. 🏎️💨
+> 🔑 Depois de instalar: abra pelo atalho **Sim Race Professor** 🏁 da área de trabalho, vá em ⚙️ **Ajustes**, cole a sua chave grátis do Gemini e entre na pista. 🏎️💨
 
 ---
 
@@ -166,7 +166,7 @@ Escolha o jogo na tela **Início** ou deixe no modo **🤖 Automático**: o prog
 | 🔴 ACC | ✅ MoTeC `.ld` (Setup ➜ Eletrônica ➜ Telemetry Laps = 99) | `Documentos\Assetto Corsa Competizione\MoTeC` |
 | 🟢 AC EVO | ✅ MoTeC `.ld` (Setup ➜ Electronics ➜ Telemetry Laps) | `Saved Games\ACE\MoTec\<carro>\<pista>` |
 | 🟣 LMU | ✅ `.duckdb` (Settings ➜ Gameplay ➜ Auto Record), lido direto pelo programa usando o `duckdb.dll` do próprio jogo | `Le Mans Ultimate\UserData\Telemetry` |
-| 🟡 AMS2 | ❌ (o AI Race Engineer grava ao vivo) | — |
+| 🟡 AMS2 | ❌ (o Sim Race Professor grava ao vivo) | — |
 
 ### 📻 Chefe (rádio por voz)
 
@@ -419,9 +419,11 @@ Abra uma *issue* aqui no GitHub ou mande um e-mail 📧 (veja abaixo).
 
 ## 🤝 Parcerias e contato
 
-👨‍💻 **Nikolas de Barros #607**, criador do AI Race Engineer
+👨‍💻 **Nikolas de Barros #607**, criador do Sim Race Professor
 
-📧 **[airacengineer@gmail.com](mailto:airacengineer@gmail.com)**
+📧 **[simraceprofessor@gmail.com](mailto:simraceprofessor@gmail.com)**
+
+▶️ **[youtube.com/@racingprofessor](https://www.youtube.com/@racingprofessor)**
 
 - 🏁 **Equipes, ligas e campeonatos** que querem usar ou divulgar
 - 🎥 **Criadores de conteúdo** e streamers de sim racing

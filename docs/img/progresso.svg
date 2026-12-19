@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" width="900" height="392">
+<rect width="900" height="392" rx="14" fill="#0d1117"/>
+<text x="32" y="44" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="800" font-size="22" fill="#ffffff">🏁 Progresso do desenvolvimento</text>
+<text x="32" y="98" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#e8ecf1">Geral</text>
+<rect x="330" y="84" width="460" height="18" rx="9" fill="#ffffff" fill-opacity="0.08"/>
+<rect x="330" y="84" width="331" height="18" rx="9" fill="#ff2d46"/>
+<text x="806" y="99" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#ff2d46">72%</text>
+<text x="32" y="144" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">🟡 Automobilista 2</text>
+<rect x="330" y="130" width="460" height="18" rx="9" fill="#ffffff" fill-opacity="0.08"/>
+<rect x="330" y="130" width="437" height="18" rx="9" fill="#ffc21a"/>
+<text x="806" y="145" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffc21a">95%</text>
+<text x="32" y="190" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">🔴 Assetto Corsa Competizione</text>
+<rect x="330" y="176" width="460" height="18" rx="9" fill="#ffffff" fill-opacity="0.08"/>
+<rect x="330" y="176" width="414" height="18" rx="9" fill="#ff3b55"/>
+<text x="806" y="191" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#ff3b55">90%</text>
+<text x="32" y="236" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">🔵 iRacing</text>
+<rect x="330" y="222" width="460" height="18" rx="9" fill="#ffffff" fill-opacity="0.08"/>
+<rect x="330" y="222" width="345" height="18" rx="9" fill="#1f6bff"/>
+<text x="806" y="237" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#1f6bff">75%</text>
+<text x="32" y="282" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">🟣 Le Mans Ultimate</text>
+<rect x="330" y="268" width="460" height="18" rx="9" fill="#ffffff" fill-opacity="0.08"/>
+<rect x="330" y="268" width="299" height="18" rx="9" fill="#a77bff"/>
+<text x="806" y="283" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#a77bff">65%</text>
+<text x="32" y="328" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">🟢 Assetto Corsa EVO</text>
+<rect x="330" y="314" width="460" height="18" rx="9" fill="#ffffff" fill-opacity="0.08"/>
+<rect x="330" y="314" width="253" height="18" rx="9" fill="#14c08c"/>
+<text x="806" y="329" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#14c08c">55%</text>
+<text x="32" y="374" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">📦 Instalador (download)</text>
+<rect x="330" y="360" width="460" height="18" rx="9" fill="#ffffff" fill-opacity="0.08"/>
+<text x="806" y="375" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#7d8792">0%</text>
+</svg>

@@ -1,0 +1,423 @@
+<p align="center"><img src="docs/img/banner.png" alt="AI Race Engineer" width="100%"></p>
+
+<h1 align="center">🏁 AI Race Engineer 🎧🏎️💨</h1>
+
+<p align="center">
+  <b>Seu engenheiro de corrida com inteligência artificial, em português 🇧🇷</b><br>
+  📈 Analisa sua telemetria · 📻 fala com você pelo rádio · 🔧 acerta o carro com você · 🖥️ overlays por cima do jogo
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/progresso-72%25-ff2d46" alt="Progresso 72%">
+  <img src="https://img.shields.io/badge/status-em%20desenvolvimento%20🚧-orange" alt="Status">
+  <img src="https://img.shields.io/badge/testado%20na%20pista-AMS2%20%E2%9C%85%20%C2%B7%20ACC%20%E2%9C%85-2ea44f" alt="Testado na pista">
+  <img src="https://img.shields.io/badge/simuladores-5%20🎮-blue" alt="Simuladores">
+  <img src="https://img.shields.io/badge/IA-Gemini%20%7C%20ChatGPT%20%7C%20Claude-8a2be2" alt="IA">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d6" alt="Windows">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776ab" alt="Python">
+  <img src="https://img.shields.io/badge/idioma-português%20🇧🇷-green" alt="Idioma">
+</p>
+
+<p align="center">
+  👨‍💻 Criado por <b>Nikolas de Barros #607</b> · 🤝 Parcerias e devs: <a href="mailto:airacengineer@gmail.com">airacengineer@gmail.com</a>
+</p>
+
+> [!IMPORTANT]
+> 🚧 **Em desenvolvimento.** O AI Race Engineer está sendo testado na pista, simulador por simulador. **Ainda não há download.** Esta página mostra o que ele já faz e é atualizada a cada recurso validado. ⭐ Acompanhe por aqui! [Veja o progresso 👇](#-download)
+
+![Tela inicial](docs/img/inicio.png)
+
+---
+
+## 🆕 Novidades (dezembro 2026) · testado de verdade na pista 🏁
+
+> Dia de testes no cockpit com **Automobilista 2** ✅ e **Assetto Corsa Competizione** ✅. Tudo que deu problema na pista virou correção na hora.
+
+| | Novidade |
+|---|---|
+| 🗣️ | **O chefe comenta cada volta** sozinho: *“1:47,5, três décimos mais lento. Na curva 4 você freou 12 metros antes. Dá para frear mais tarde.”* Você escolhe quanto ele fala: **pouco · normal · muito** |
+| ⏱️ | **Delta novo**: número grande no centro, barra que cresce do meio, seta ▲▼ de tendência e **tempo previsto** da volta |
+| 🎙️ | **HUD do rádio** que muda de cor: cinza *pronto* · 🔴 *ouvindo você* · 🟢 *falando*, com equalizador animado |
+| 🛞 | **ACC: pit completo pelo rádio** — combustível, **Change Tyres** (troca ou não os pneus) e **reparos** de suspensão e carroceria no MFD |
+| ⚙️ | **“Antes de correr no ‹jogo›”**: ao escolher o simulador, a tela inicial mostra o que configurar nele (telemetria, teclas do pit, janela sem bordas) |
+| 🎚️ | Overlays com **transparência**, **tamanho** (automático para monitor ultrawide), **escolha do monitor** e **prévia ao vivo** |
+| 🔊 | **Volume das vozes** até 300% e botão ▶ Testar |
+| 🪟 | Acabou o limite de voz do Gemini grátis? O chefe **continua falando** na voz do Windows, **no gênero que você escolheu** (Daniel 🧔 ou Maria 👩) |
+| 🛡️ | Botão “maluco” do volante (que aperta sozinho) é detectado e **bloqueado** — o rádio não dispara mais sem você pedir |
+| 📈 | Telemetria junta voltas gravadas ao vivo + arquivos MoTeC sem travar, e conta as voltas da ACC e do AMS2 certinho |
+| ℹ️ | Nova aba **Sobre** e **Ajustes** organizados em 3 abas: 🧠 IA · 🎮 Volante e teclas · 🔊 Som e voz |
+
+<p align="center"><img src="docs/img/delta.png" alt="Overlay de delta e HUD do rádio" width="85%"></p>
+<p align="center"><sub>⏱️ Delta ganhando (verde) e perdendo (vermelho) · 🎙️ HUD do rádio: pronto, ouvindo você, falando</sub></p>
+
+---
+
+## 📑 Índice
+
+- [🆕 Novidades](#-novidades-dezembro-2026--testado-de-verdade-na-pista-)
+- [✨ O que ele faz](#-o-que-ele-faz)
+- [🎮 Simuladores suportados](#-simuladores-suportados)
+- [🚧 Download](#-download)
+- [🧩 Módulos](#-módulos)
+  - [🏠 Início](#-início)
+  - [📈 Telemetria](#-telemetria)
+  - [📻 Chefe (rádio por voz)](#-chefe-rádio-por-voz)
+  - [🔧 Engenheiro de setup](#-engenheiro-de-setup)
+  - [🎬 Vídeos de setup](#-vídeos-de-setup)
+  - [🖥️ Overlays](#️-overlays)
+  - [💬 Mensagens prontas no chat](#-mensagens-prontas-no-chat)
+  - [⚙️ Ajustes](#️-ajustes)
+- [🧠 Inteligência artificial](#-inteligência-artificial)
+- [🔌 Como os dados chegam ao programa](#-como-os-dados-chegam-ao-programa)
+- [🗺️ Roadmap](#️-roadmap)
+- [❓ Perguntas frequentes](#-perguntas-frequentes)
+- [🤝 Parcerias e contato](#-parcerias-e-contato)
+
+---
+
+## ✨ O que ele faz
+
+| | |
+|---|---|
+| 📈 **Telemetria** | Pega a sua melhor volta e mostra, curva por curva, onde você ganhou ⏫ e onde perdeu ⏬ tempo, com mapa da pista e replay ▶️ |
+| 📻 **Chefe no rádio** | Aperte um botão no volante 🎮 e converse: *“chefe, põe 30 litros e não troca os pneus”*, *“como estão meus pneus?”*, *“quanto o da frente está virando?”* |
+| 🔧 **Engenheiro de setup** | Diga *“o carro sai de traseira na saída da curva”* e ele explica o porquê e sugere até 3 mudanças. Na ACC e no LMU ele **grava o setup pronto** com o nome que você escolher 💾 |
+| 🎬 **Vídeos de setup** | 87 vídeos curtos com um carrinho de brinquedo 🚗 e desenhos das peças: o que é cada ajuste e o que ele muda no carro, em todos os simuladores |
+| ⏱️ **Estratégia de endurance** | Calcula quanto combustível falta, quanto pôr em cada parada e a melhor volta para parar, de olho em quem já foi ao box |
+| 🖥️ **Overlays** | Classificação, relativo, delta, combustível e a lista de mudanças de setup por cima do jogo |
+| 🎓 **Para iniciantes** | Tudo em português simples. Nunca mexeu em cambagem, mola ou asa? É para você! 🙌 |
+
+---
+
+## 🎮 Simuladores suportados
+
+Escolha o jogo na tela **Início** ou deixe no modo **🤖 Automático**: o programa descobre sozinho qual simulador está aberto.
+
+| Simulador | 📈 Telemetria | 🗺️ Mapa | 📻 Chefe | ⛽ Pit pelo rádio | 🔧 Setup | 🖥️ Overlays |
+|---|:---:|:---:|:---:|:---:|---|---|
+| 🔵 **iRacing** | ✅ | ✅ GPS do `.ibt` | ✅ | ✅ o chefe programa sozinho | 📋 Explica e marca ✓ quando você muda na garagem | 🏅 Com licença, SR e iRating |
+| 🔴 **Assetto Corsa Competizione** | ✅ | ✅ | ✅ | ✅ combustível no MFD, conferido | 💾 **Grava setup novo com o seu nome** | ✅ Posição, gaps e melhor volta |
+| 🟣 **Le Mans Ultimate** | ✅ | ✅ | ✅ | ✅ energia/combustível e pneus | 💾 **Grava setup novo com o seu nome** | ✅ Com o nome dos rivais |
+| 🟡 **Automobilista 2** | ✅ | ✅ | ✅ | ✅ combustível no ICM | 💡 Explica o que mudar | ✅ Posição, gaps e melhor volta |
+| 🟢 **Assetto Corsa EVO** | ✅ | ✅ | ✅ | 🗣️ o chefe diz o que pôr no menu | 💡 Explica o que mudar | ✅ Posição, gaps e melhor volta |
+
+> 💡 A análise da volta, o chefe e o engenheiro funcionam **igual em todos os jogos**. Cada simulador tem só um “leitor” próprio que traduz os dados dele.
+>
+> 🧪 **Beta:** o iRacing já foi testado de verdade. ACC, LMU, AMS2 e AC EVO estão prontos e em teste na pista agora.
+
+⚠️ **Automobilista 2:** no jogo, vá em **Opções ➜ Sistema** e deixe **Shared Memory = Project CARS 2**. Sem isso o programa não enxerga o jogo.
+
+---
+
+## 🚧 Download
+
+<p align="center"><img src="docs/img/progresso.png" alt="Progresso do desenvolvimento: 72%" width="80%"></p>
+
+| Simulador | Progresso | Teste na pista |
+|---|---|---|
+| 🟡 Automobilista 2 | 95% | ✅ aprovado |
+| 🔴 Assetto Corsa Competizione | 90% | ✅ aprovado (falta pneu de chuva automático) |
+| 🔵 iRacing | 75% | 🔜 próximo |
+| 🟣 Le Mans Ultimate | 65% | 🔜 próximo |
+| 🟢 Assetto Corsa EVO | 55% | 🔜 próximo |
+| 📦 Instalador | 0% | ⏳ depois dos testes |
+
+> Quando todos estiverem validados, o instalador aparece aqui. Quer testar antes ou ajudar? 📧 **[airacengineer@gmail.com](mailto:airacengineer@gmail.com)**
+
+---
+
+## 🧩 Módulos
+
+### 🏠 Início
+
+- 🎮 Escolha do simulador (ou 🤖 automático, que reconhece o jogo aberto até no menu)
+- ⚙️ Card **“Antes de correr no ‹jogo›”** com o que ligar em cada simulador e o passo a passo completo
+- 🟢 Mostra se o jogo está conectado, a pista, o carro, a sessão e o clima
+- ⚡ Números ao vivo: velocidade, marcha, volta atual, delta, combustível e posição
+
+### 📈 Telemetria
+
+![Telemetria](docs/img/telemetria.png)
+
+- 🗺️ **Mapa real da pista**, desenhado com as coordenadas da própria telemetria
+- 🔴 **O carro é um círculo no mapa.** Passe o mouse ou arraste e veja 🚀 velocidade, 🟢 acelerador, 🟠 freio e ⚙️ marcha
+- ▶️ **Play da volta** (1x, 2x, 4x) com o gráfico de velocidade, pedais e delta sincronizados
+- 🏆 **Sua melhor volta contra a referência**, curva por curva:
+  - ❌ onde você perdeu tempo (*“freou 18 m antes”*, *“passou 6 km/h mais lento no meio da curva”*)
+  - ✅ onde você foi bem (*“saída limpa, mantenha essa linha”*)
+- 💾 Cada volta é gravada sozinha, em todos os jogos, enquanto o programa está aberto
+- 📥 Também lê os arquivos que os jogos gravam: `.ibt` do iRacing e **MoTeC `.ld`** da ACC e do AC EVO
+- 📘 Botão **“Como gravar telemetria”** com o passo a passo de cada jogo e o link oficial do [MoTeC i2 Pro](https://www.motec.com.au/downloads) (versão 1.1.6.0904, [download direto 64 bits](https://moteconline.motec.com.au/ResourceDownload/DownloadPayload?ResourceTypeName=Software&ResourceName=i2p.x64Release&Version=01.01.06.0904)) 📊
+
+| Jogo | Grava sozinho? | Onde ficam os arquivos |
+|---|---|---|
+| 🔵 iRacing | ✅ `.ibt` (Alt+L) | `Documentos\iRacing\telemetry` |
+| 🔴 ACC | ✅ MoTeC `.ld` (Setup ➜ Eletrônica ➜ Telemetry Laps = 99) | `Documentos\Assetto Corsa Competizione\MoTeC` |
+| 🟢 AC EVO | ✅ MoTeC `.ld` (Setup ➜ Electronics ➜ Telemetry Laps) | `Saved Games\ACE\MoTec\<carro>\<pista>` |
+| 🟣 LMU | ✅ `.duckdb` (Settings ➜ Gameplay ➜ Auto Record), lido direto pelo programa usando o `duckdb.dll` do próprio jogo | `Le Mans Ultimate\UserData\Telemetry` |
+| 🟡 AMS2 | ❌ (o AI Race Engineer grava ao vivo) | — |
+
+### 📻 Chefe (rádio por voz)
+
+![Chefe](docs/img/chefe.png)
+
+Aperte o botão no volante 🎮 e fale **do seu jeito**. Não existe frase decorada: a IA entende a intenção. 🧠
+
+| Você fala 🗣️ | O chefe faz 🤖 |
+|---|---|
+| “Chefe, adiciona 10 litros no próximo pit” | ⛽ Programa +10 L e diz quantas voltas dá |
+| “No próximo pit põe só 30 litros e não troca os pneus” | ⛽ 30 L + 🛞 sem troca |
+| “Chefe, coloca pneu de chuva no próximo pit” | 🌧️ Pneus de chuva |
+| “Qual a condição da pista?” | 🛣️ Seca, úmida ou molhada |
+| “Qual a temperatura da pista?” | 🌡️ Pista e ar |
+| “Como estão meus pneus?” | 🛞 Temperatura e desgaste dos quatro |
+| “Qual a previsão do tempo?” | ☁️ Clima agora e o que vem (na ACC, previsão de 10 e 30 min) |
+| “Qual o tempo do piloto à minha frente?” | ⏱️ Gap, última e melhor volta dele |
+| “Quem vem atrás de mim?” | 👀 Gap e ritmo |
+| “Chefe, manda Sorry no chat” | 💬 Aperta a tecla cadastrada (ex.: F2) |
+
+> ⛽ **O chefe programa o pit sozinho:**
+> - 🔵 **iRacing:** combustível, pneus, chuva, reparo rápido e para-brisa pelo SDK oficial
+> - 🔴 **ACC:** abre a página de pit do MFD, acha a linha do combustível e **confere na memória do jogo** até bater o valor; marca/desmarca **Change Tyres** e os **reparos de suspensão e carroceria** ✅ testado na pista
+> - 🟡 **AMS2:** ajusta combustível e pneus no ICM ✅ testado na pista
+> - 🟣 **LMU:** usa o servidor do próprio jogo (o mesmo da interface) para mudar energia virtual/combustível e pneus
+> - 🟢 **AC EVO:** o chefe diz o que pôr no menu
+>
+> ⌨️ As teclas do menu de pit da ACC e do AMS2 ficam em **Ajustes**. O jogo precisa estar na tela (janela ativa).
+
+🎙️ **Quatro vozes:**
+
+| Voz | Estilo |
+|---|---|
+| 🧔 Marco | Masculina grave, séria |
+| 😄 Léo | Masculina animada |
+| 👩 Helena | Feminina grave, séria |
+| 🤩 Bia | Feminina animada |
+
+🔔 **Avisos automáticos** (opcional): ⚡ volta mais rápida, ⛽ combustível baixo, 🏁 quanto falta para terminar a corrida, 🌧️ começou a chover, 🪟 janela de pit.
+
+🗣️ **Comentário de cada volta** (sem gastar IA, funciona até sem internet):
+
+| Nível | O que ele fala no fim da volta |
+|---|---|
+| 🤫 Pouco | Só volta mais rápida e volta muito ruim |
+| 🙂 Normal | Tempo + a curva onde você mais perdeu e o porquê |
+| 🗯️ Muito | Tempo + as 2 curvas onde perdeu + volta invalidada |
+
+> Exemplos: *“freou 15 metros antes, dá para frear mais tarde”* · *“acelerou tarde, volte ao acelerador mais cedo”* · *“passou 8 km/h mais lento no meio”* · *“na curva 7 você errou e perdeu 3 segundos”*
+
+🎙️ **HUD do rádio** na tela: muda de cor quando está ouvindo 🔴 e falando 🟢, sem texto atrapalhando.
+
+🔁 Um terceiro botão no volante **repete** a última mensagem.
+
+
+#### ⏱️ Estratégia para corridas longas (endurance)
+- ⛽ Consumo médio por volta, litros para terminar (com margem de segurança) e quanto falta
+- 🔢 Quantas paradas e **quantos litros em cada uma**, respeitando o tamanho do tanque
+- 🪟 **Janela de pit**: a primeira volta em que o combustível cabe no tanque e a última antes de secar
+- ⏳ Tempo perdido no pit **medido nas suas paradas** (ou estimado no começo)
+- 🏁 **Se parar agora, volta em que posição**, quem te passa e o tráfego na saída
+- 👀 Conta as paradas de **todos os carros**: quem já parou, há quantas voltas, quem está no box agora (undercut/overcut)
+- 📢 Avisos automáticos: "janela de pit aberta" e "box nesta volta!"
+- 🗣️ Pergunte: "chefe, quando eu paro?", "quantos litros coloco?", "dá para terminar?"
+
+### 🔧 Engenheiro de setup
+
+![Setup](docs/img/setup.png)
+
+> ⭐ **O coração do programa.** Feito para quem é **leigo** em setup.
+
+1. 🗣️ Você descreve o problema: *“engenheiro, o carro está saindo de traseira na saída da curva”*
+2. 🧠 Ele explica **o que está acontecendo**, em português claro
+3. 🛠️ Sugere **no máximo três mudanças**, da mais segura para a mais forte, cada uma com o porquê
+4. 🚗 Um desenho do carro mostra **onde fica cada peça**
+5. 💾 Na ACC e no LMU: escreva um nome, clique em **Salvar no jogo** e o setup novo aparece na garagem!
+
+**Sintomas que ele entende** (e qualquer outro jeito de dizer):
+
+- 🔄 Sai de traseira: na entrada, no meio ou na saída da curva
+- ➡️ Sai de frente / vai reto: na entrada, no meio ou na saída
+- 🛑 Instável na freada
+- 🐢 Lento nas retas
+- 🔥 Pneus esquentando demais
+- 💥 Batendo no chão ou pulando na zebra
+
+| Simulador | Como o setup chega no carro |
+|---|---|
+| 🔵 iRacing | 📋 Lê o setup ao vivo, mostra a ficha igual à garagem e marca ✓ em cada campo que você acertar (o iRacing não deixa gravar o `.sto` por fora) |
+| 🔴 ACC | 💾 Você escolhe o setup de partida, ele cria um **arquivo novo** com as mudanças e o nome que você deu. O original fica intacto ✅ |
+| 🟣 LMU | 💾 Igual à ACC: setup novo `.svm` na pasta da pista |
+| 🟡 AMS2 / 🟢 AC EVO | 💡 O arquivo desses jogos é fechado, então ele explica o que mudar e você ajusta na garagem |
+
+🖥️ **Overlay na garagem:** uma lista por cima do jogo com tudo o que falta mudar.
+
+💡 **Clicou em qualquer campo do setup?** Aparece na hora a explicação **“O que é”** daquele ajuste e o botão **▶ Ver exemplo animado**.
+
+### 🎬 Vídeos de setup
+
+> 🚗 Igual a um carrinho de brinquedo: você **vê** o que cada ajuste faz, sem precisar entender de engenharia.
+
+Abra pelo botão **🎬 Vídeos de setup** na tela do setup, ou pelo **▶ Ver exemplo animado** em qualquer campo ou sugestão do engenheiro. Cada vídeo tem duas abas:
+
+| Aba | O que mostra |
+|---|---|
+| 🔧 **O que é** | Um desenho da peça mexendo de **menos** até **mais**: a barra estabilizadora engrossando, os furos do amortecedor fechando, a asa inclinando, as rodas abrindo e fechando... |
+| ⚖️ **Menos × mais** | Dois carrinhos lado a lado na pista: o 🔴 vermelho com menos e o 🔵 azul com mais daquele ajuste |
+
+**🎞️ São 87 vídeos** (cerca de 4 MB no total, formato leve `.webm`, já vêm com o programa):
+
+- 🚦 **10 situações**, mostrando *“o problema”* × *“depois de acertar”*: sai de traseira (entrada, meio, saída), sai de frente (entrada, meio, saída), instável na freada, lento nas retas, pneus esquentando, batendo no chão e pulando na zebra
+- 🔩 **Todos os ajustes dos 5 jogos**: barra, mola, mola auxiliar, amortecedores (compressão e retorno, lento e rápido), batente e folga, altura, haste, splitter, asa, duto e disco de freio, diferencial e pré-carga, convergência, cambagem, caster, pressão e composto do pneu, balanço, migração, pressão e pastilha de freio, TC, ABS, combustível, marchas, mapa do motor, limite de giro, radiador, sistema híbrido, energia virtual (LMU), direção e distribuição de peso
+- 🏷️ **Nome em cada jogo**: cada vídeo traz uma tabela com o nome que o iRacing, a ACC, o LMU, o AMS2 e o AC EVO dão para aquele ajuste na garagem. O seu jogo aparece em destaque 🟨
+- 📻 Quando você pede ajuda ao engenheiro (*“sai de traseira na saída”*), a resposta já vem com o botão **🎬 Ver o que está acontecendo**
+
+### 🖥️ Overlays
+
+![Overlays](docs/img/overlays.png)
+
+Janelas transparentes por cima do jogo. Arraste cada uma para onde quiser e ligue só as que usa. 🖱️
+
+- 🏆 **Classificação**: posição, número, nome e diferença (no iRacing também licença colorida, SR e iRating)
+- 📊 **Sua corrida**: no iRacing, iRating 📈📉 e SR ganhando ou perdendo; nos outros, gaps para quem está perto e melhor volta
+- 🚗 **Relativo**: quem está perto de você na pista
+- ⏱️ **Delta** para a sua melhor volta, com barra central, tendência ▲▼ e tempo previsto
+- 🎙️ **Rádio**: HUD que muda de cor quando o chefe ouve ou fala
+- ⛽ **Combustível**: litros, voltas restantes e quanto falta para terminar
+- 🔧 **Mudanças de setup** na garagem
+
+🎨 **Aparência:** transparência (30–100%), tamanho (automático para monitores grandes e ultrawide ou manual), **qual monitor** e uma **prévia ao vivo** antes de ir para a pista.
+
+> ⚠️ Use o jogo em **janela sem bordas** (borderless). Ela ocupa a tela toda, igual à tela cheia.
+
+### 💬 Mensagens prontas no chat
+
+- 🎮 Um cadastro **por simulador**: tecla ➕ texto (ex.: **F2 ➜ Sorry**, **F3 ➜ Good Race**)
+- ⌨️ Para escolher a tecla, é só apertar no teclado (vale combinação, como Ctrl+F2)
+- 🗣️ Na corrida: *“chefe, manda Sorry no chat”* e ele aperta F2 por você
+- 🌍 No iRacing, frases livres também: *“manda no chat que foi mal pela batida”* vira inglês e vai no chat
+
+### ⚙️ Ajustes
+
+![Ajustes](docs/img/ajustes-som.png)
+
+- 🧠 Escolha da IA e da chave de API, com **tutorial passo a passo** embutido (links clicáveis e botão copiar 📋)
+- 🎮 Botões do volante: rádio do chefe, engenheiro e repetir mensagem
+- 🎤🔊 **Som:** escolha o microfone e o alto-falante, com teste de cada um
+- 💬 Mensagens prontas no chat
+- 🗂️ Separado em 3 abas: 🧠 **Inteligência artificial** · 🎮 **Volante e teclas** · 🔊 **Som e voz**
+- 🔔 Avisos automáticos · 🗣️ quanto o chefe comenta · 🎓 modo iniciante · 🔊 volume das vozes até 300% · 📏 unidades
+- 🛡️ Botão do volante que aperta sozinho é bloqueado automaticamente
+
+### ℹ️ Sobre
+
+![Sobre](docs/img/sobre.png)
+
+Criador, contato para parcerias, GitHub e tudo o que o programa faz.
+
+---
+
+## 🧠 Inteligência artificial
+
+| Fornecedor | Custo | Observação |
+|---|---|---|
+| 🟢 **Google Gemini** | 🆓 **Grátis** (padrão) | Texto: limite grande, dá para a corrida toda. 🔊 Voz da IA: só **poucas falas por dia** (hoje ~10) |
+| ⚫ **OpenAI (ChatGPT)** | 💳 Pago à parte | ⚠️ O ChatGPT Plus **não** inclui a API |
+| 🟠 **Anthropic (Claude)** | 💳 Pago à parte | ⚠️ O Claude Pro **não** inclui a API |
+
+- 📘 Passo a passo para conseguir cada chave: dentro do programa, com links e botão copiar
+- 🔐 A chave fica guardada **só no seu computador**, nunca vai para o GitHub
+- ⚡ Com o Gemini grátis o programa escolhe sozinho o modelo mais rápido disponível e troca se um estiver lotado
+- 🎙️ O programa transforma sua fala em texto, manda para a IA e lê a resposta com a voz escolhida
+- 🪟 **Acabou o limite de voz do Gemini grátis (ou sem internet)?** O chefe **não fica mudo**: continua com a **voz do Windows**, no mesmo gênero que você escolheu (🧔 Daniel para Marco e Léo, 👩 Maria para Helena e Bia). O limite volta no dia seguinte
+
+---
+
+## 🔌 Como os dados chegam ao programa
+
+```
+ 🎮 Simulador ──(SDK / memória compartilhada oficial)──▶ 🧩 Leitor do jogo
+                                                            │
+              ┌─────────────────────────────────────────────┼──────────────────────────┐
+              ▼                                             ▼                          ▼
+      📈 Telemetria e mapa                       📻 Chefe e 🔧 engenheiro          🖥️ Overlays
+     (grava cada volta)                        (🧠 IA + 🎙️ voz + comandos)     (classificação, delta...)
+```
+
+| Jogo | Como o programa lê |
+|---|---|
+| 🔵 iRacing | SDK oficial (60x por segundo) + arquivos `.ibt` com o GPS da pista |
+| 🔴 ACC | Memória compartilhada oficial da Kunos |
+| 🟣 LMU | Memória compartilhada oficial que vem com o jogo (pasta `Support\SharedMemoryInterface`) |
+| 🟡 AMS2 | Memória compartilhada oficial no formato Project CARS 2 |
+| 🟢 AC EVO | Memória compartilhada da Kunos |
+
+🛡️ O programa **só lê** os dados que os próprios jogos oferecem para apps de telemetria e overlay. Nada de mexer no jogo. ✅
+
+---
+
+## 🗺️ Roadmap
+
+- [x] 🎨 Protótipo visual clicável
+- [x] 📝 Decisões do projeto documentadas
+- [x] 📘 Tutorial de chaves de API
+- [x] 🏁 Programa completo em uma janela, com atalho e ícone na área de trabalho
+- [x] 📈 Telemetria real: gravação de voltas, mapa e comparação curva a curva
+- [x] 📻 Chefe por voz com comandos de pit (iRacing)
+- [x] 🔧 Engenheiro de setup com ficha e conferência ao vivo
+- [x] 🖥️ Overlays por cima do jogo
+- [x] 💬 Mensagens de chat por voz
+- [x] 🎤 Escolha de microfone e alto-falante
+- [x] 🎮 ACC · LMU · AMS2 · AC EVO
+- [x] 💾 Salvar setup com nome na ACC e no LMU
+- [x] 📊 Leitura dos arquivos MoTeC da ACC e do AC EVO + tutorial de gravação
+- [x] 🎬 Vídeos de setup: o que é cada ajuste e cada situação, em todos os simuladores
+- [x] ⏱️ Estratégia de combustível e de pit para endurance
+- [x] 🧪 Teste na pista: 🟡 AMS2 ✅ · 🔴 ACC ✅
+- [ ] 🧪 Teste na pista: 🟢 AC EVO · 🟣 LMU · 🔵 iRacing
+- [x] 🗣️ Chefe comentando cada volta
+- [ ] 🌧️ ACC: escolher pneu de chuva sozinho no MFD
+- [x] 🟣 Ler os arquivos `.duckdb` do LMU
+- [x] ⛽ Pit pelo rádio na ACC, no AMS2 e no LMU
+- [ ] 🥽 Overlays em VR
+- [ ] 📦 Instalador sem precisar do Python
+
+---
+
+## ❓ Perguntas frequentes
+
+**🤔 Preciso pagar alguma coisa?**
+Não! 🆓 Com o Gemini grátis tudo funciona sem custo extra.
+
+**🖥️ Preciso jogar em janela?**
+Para os overlays, use **janela sem bordas**. Ela ocupa a tela inteira, igual à tela cheia.
+
+**🔧 Não entendo nada de setup. Serve para mim?**
+É exatamente para você! 🎓 O modo iniciante explica cada termo e muda pouca coisa de cada vez.
+
+**💾 O programa estraga meus setups?**
+Não. Na ACC e no LMU ele sempre cria um **arquivo novo** com o nome que você escolher. O setup original fica do jeito que estava. ✅
+
+**🛡️ Isso é permitido?**
+Sim. O programa usa os canais oficiais de telemetria de cada jogo, os mesmos de apps de overlay conhecidos.
+
+**🐞 Achei um bug ou tenho uma ideia!**
+Abra uma *issue* aqui no GitHub ou mande um e-mail 📧 (veja abaixo).
+
+---
+
+## 🤝 Parcerias e contato
+
+👨‍💻 **Nikolas de Barros #607**, criador do AI Race Engineer
+
+📧 **[airacengineer@gmail.com](mailto:airacengineer@gmail.com)**
+
+- 🏁 **Equipes, ligas e campeonatos** que querem usar ou divulgar
+- 🎥 **Criadores de conteúdo** e streamers de sim racing
+- 💻 **Devs** que querem ajudar a desenvolver (Python, leitores de simuladores, interface)
+- 🛠️ **Fabricantes** de volantes, cockpits e periféricos
+
+Bora acelerar juntos! 🏎️💨🔥
+
+---
+
+<p align="center">Feito com ❤️ e 🏎️ no Brasil 🇧🇷 por <b>Nikolas de Barros #607</b></p>

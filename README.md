@@ -13,8 +13,8 @@
   <img src="https://img.shields.io/badge/testado%20na%20pista-AMS2%20%E2%9C%85%20%C2%B7%20ACC%20%E2%9C%85-2ea44f" alt="Testado na pista">
   <img src="https://img.shields.io/badge/simuladores-5%20🎮-blue" alt="Simuladores">
   <img src="https://img.shields.io/badge/IA-Gemini%20%7C%20ChatGPT%20%7C%20Claude-8a2be2" alt="IA">
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d6" alt="Windows">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776ab" alt="Python">
+  <img src="https://img.shields.io/badge/instalador-Windows%2010%20%7C%2011-0078d6" alt="Instalador">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-0.7.0%20Beta-8a2be2" alt="Versão">
   <img src="https://img.shields.io/badge/idioma-português%20🇧🇷-green" alt="Idioma">
 </p>
 
@@ -58,6 +58,7 @@
 - [✨ O que ele faz](#-o-que-ele-faz)
 - [🎮 Simuladores suportados](#-simuladores-suportados)
 - [🚧 Download](#-download)
+- [📦 Instalação](#-instalação)
 - [🧩 Módulos](#-módulos)
   - [🏠 Início](#-início)
   - [📈 Telemetria](#-telemetria)
@@ -122,7 +123,17 @@ Escolha o jogo na tela **Início** ou deixe no modo **🤖 Automático**: o prog
 | 🟢 Assetto Corsa EVO | 55% | 🔜 próximo |
 | 📦 Instalador | 0% | ⏳ depois dos testes |
 
-> Quando todos estiverem validados, o instalador aparece aqui. Quer testar antes ou ajudar? 📧 **[airacengineer@gmail.com](mailto:airacengineer@gmail.com)**
+> Quando todos estiverem validados, o **instalador para Windows 10/11** aparece aqui. Quer testar antes ou ajudar? 📧 **[airacengineer@gmail.com](mailto:airacengineer@gmail.com)**
+
+---
+
+## 📦 Instalação
+
+> 🪟 **Sem complicação:** o AI Race Engineer vai sair **pronto para Windows 10 e 11**, com **instalador** (próximo, próximo, concluir ✅). Você **não precisa instalar Python** nem nenhum outro programa de programação.
+>
+> 🔄 **Atualizações:** quando sair uma versão nova, o programa **avisa** e só atualiza **se você permitir**. Em **Sobre ➜ 🔄 Verificar atualizações** você confere a qualquer hora a sua versão, a build e a data.
+>
+> 🔑 Depois de instalar: abra pelo atalho, vá em ⚙️ **Ajustes**, cole a sua chave grátis do Gemini e entre na pista. 🏎️💨
 
 ---
 
@@ -379,7 +390,8 @@ Criador, contato para parcerias, GitHub e tudo o que o programa faz.
 - [x] 🟣 Ler os arquivos `.duckdb` do LMU
 - [x] ⛽ Pit pelo rádio na ACC, no AMS2 e no LMU
 - [ ] 🥽 Overlays em VR
-- [ ] 📦 Instalador sem precisar do Python
+- [ ] 📦 Instalador para Windows 10/11 (sem precisar instalar nada antes)
+- [x] 🔄 Verificação de atualizações (Sobre ➜ Versão), instala só com a sua permissão
 
 ---
 

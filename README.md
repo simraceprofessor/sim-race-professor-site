@@ -22,6 +22,10 @@
   👨‍💻 Criado por <b>Nikolas de Barros #607</b> · 🤝 Parcerias e devs: <a href="mailto:simraceprofessor@gmail.com">simraceprofessor@gmail.com</a> · ▶️ <a href="https://www.youtube.com/@racingprofessor">YouTube</a>
 </p>
 
+<p align="center">
+  🌐 <b>Site oficial:</b> <a href="https://simraceprofessor.github.io">simraceprofessor.github.io</a> · ▶️ <b>Canal:</b> <a href="https://www.youtube.com/@racingprofessor">youtube.com/@racingprofessor</a>
+</p>
+
 > [!IMPORTANT]
 > 🚧 **Em desenvolvimento.** O Sim Race Professor está sendo testado na pista, simulador por simulador. **Ainda não há download.** Esta página mostra o que ele já faz e é atualizada a cada recurso validado. ⭐ Acompanhe por aqui! [Veja o progresso 👇](#-download)
 
@@ -35,6 +39,9 @@
 
 | | Novidade |
 |---|---|
+| 🎯 | **Telemetria com dica em cada curva**: mostra **quanto tempo você perdeu** e **o que fazer** — *“frear 12 m mais tarde”*, *“pisar mais forte no freio”*, *“soltar o freio mais cedo”*, *“levar mais velocidade no meio da curva”*, *“voltar ao acelerador antes”*, *“o carro está rolando, sem pedal”*. Funciona **em todos os simuladores** |
+| 📻 | **O chefe fala as dicas no rádio** depois de cada volta, curva por curva |
+| 🌐 | **Site oficial no ar**: [simraceprofessor.github.io](https://simraceprofessor.github.io) · ▶️ canal [@racingprofessor](https://www.youtube.com/@racingprofessor) |
 | 🗣️ | **O chefe comenta cada volta** sozinho: *“1:47,5, três décimos mais lento. Na curva 4 você freou 12 metros antes. Dá para frear mais tarde.”* Você escolhe quanto ele fala: **pouco · normal · muito** |
 | ⏱️ | **Delta novo**: número grande no centro, barra que cresce do meio, seta ▲▼ de tendência e **tempo previsto** da volta |
 | 🎙️ | **HUD do rádio** que muda de cor: cinza *pronto* · 🔴 *ouvindo você* · 🟢 *falando*, com equalizador animado |
@@ -156,6 +163,18 @@ Escolha o jogo na tela **Início** ou deixe no modo **🤖 Automático**: o prog
 - 🏆 **Sua melhor volta contra a referência**, curva por curva:
   - ❌ onde você perdeu tempo (*“freou 18 m antes”*, *“passou 6 km/h mais lento no meio da curva”*)
   - ✅ onde você foi bem (*“saída limpa, mantenha essa linha”*)
+- 🎯 **Dica concreta em cada curva**, com o **tempo perdido** ali e o que mudar:
+
+| O que ele vê | Exemplo de dica |
+|---|---|
+| 🛑 Freou cedo demais | *“Frear 12 m mais tarde”* |
+| 🦶 Pouca pressão no pedal | *“Pisar mais forte no freio”* |
+| 🐢 Segurou o freio demais | *“Soltar o freio mais cedo”* |
+| 🌀 Lento no meio da curva | *“Levar 6 km/h a mais no meio”* |
+| 🟢 Acelerou tarde | *“Voltar ao acelerador antes”* |
+| 😴 Carro rolando sem pedal | *“O carro está rolando: freie ou acelere”* |
+
+  > 📻 Depois de cada volta, **o chefe fala essas dicas no rádio**. Funciona em **todos os simuladores**.
 - 💾 Cada volta é gravada sozinha, em todos os jogos, enquanto o programa está aberto
 - 📥 Também lê os arquivos que os jogos gravam: `.ibt` do iRacing e **MoTeC `.ld`** da ACC e do AC EVO
 - 📘 Botão **“Como gravar telemetria”** com o passo a passo de cada jogo e o link oficial do [MoTeC i2 Pro](https://www.motec.com.au/downloads) (versão 1.1.6.0904, [download direto 64 bits](https://moteconline.motec.com.au/ResourceDownload/DownloadPayload?ResourceTypeName=Software&ResourceName=i2p.x64Release&Version=01.01.06.0904)) 📊
@@ -424,6 +443,8 @@ Abra uma *issue* aqui no GitHub ou mande um e-mail 📧 (veja abaixo).
 📧 **[simraceprofessor@gmail.com](mailto:simraceprofessor@gmail.com)**
 
 ▶️ **[youtube.com/@racingprofessor](https://www.youtube.com/@racingprofessor)**
+
+🌐 **[simraceprofessor.github.io](https://simraceprofessor.github.io)**
 
 - 🏁 **Equipes, ligas e campeonatos** que querem usar ou divulgar
 - 🎥 **Criadores de conteúdo** e streamers de sim racing

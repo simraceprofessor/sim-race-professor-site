@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/progresso-72%25-ff2d46" alt="Progresso 72%">
   <img src="https://img.shields.io/badge/status-em%20desenvolvimento%20🚧-orange" alt="Status">
-  <img src="https://img.shields.io/badge/testado%20na%20pista-AMS2%20%E2%9C%85%20%C2%B7%20ACC%20%E2%9C%85-2ea44f" alt="Testado na pista">
+  <img src="https://img.shields.io/badge/testado%20na%20pista-iRacing%20%E2%9C%85%20%C2%B7%20AMS2%20%E2%9C%85%20%C2%B7%20ACC%20%E2%9C%85-2ea44f" alt="Testado na pista">
   <img src="https://img.shields.io/badge/simuladores-5%20🎮-blue" alt="Simuladores">
   <img src="https://img.shields.io/badge/IA-Gemini%20%7C%20ChatGPT%20%7C%20Claude-8a2be2" alt="IA">
   <img src="https://img.shields.io/badge/instalador-Windows%2010%20%7C%2011-0078d6" alt="Instalador">
@@ -33,7 +33,57 @@
 
 ---
 
-## 🆕 Novidades (dezembro 2026) · testado de verdade na pista 🏁
+## 🎄 Atualização de Natal · 25/12/2026 🎁
+
+> **Feliz Natal, pilotos! 🎅🏁** Hoje o Sim Race Professor passou o dia no cockpit do **iRacing**, e este é o nosso presentinho de Natal: tudo o que mudou, mostrado com sinceridade. O programa **ainda está em desenvolvimento e ainda não tem download**. Quando estiver pronto, o anúncio sai aqui e no canal. 🎁
+
+### 🎁 Testado hoje na pista, no iRacing
+
+| | Novidade |
+|---|---|
+| 👀 | **Prévia da tela do jogo**: uma cena com céu, pista e volante mostra os overlays no tamanho e no lugar reais. Dá para **arrastar cada overlay ali mesmo**, e ele muda de lugar no jogo |
+| 🖥️ | **Funciona em qualquer tela**: monitor de 23" ou 27", Full HD, 1440p, ultrawide ou três monitores. O tamanho se ajusta sozinho à tela do jogo, e com três monitores os overlays vão para o do meio |
+| 🔠 | **Tamanho do texto** separado do tamanho da janela, para ler o Relativo e a Classificação sem os overlays ficarem gigantes |
+| 🔝 | Os overlays **ficam sempre por cima do jogo**, sem roubar o foco do iRacing |
+| ⏱️ | **Delta continua marcando depois de um incidente**: se a volta não vale, ele compara com a melhor da sessão ou com a última volta, e mostra qual referência está usando |
+| 🧠 | **O chefe explica os ajustes do volante**: o que é **MAP** (mapa do motor), **TC**, **ABS** e **balanço de freio**, e diz o valor atual no seu carro. Se o carro não tem o ajuste, ele avisa |
+| 🔧 | **O chefe lê o setup carregado**: pergunte *“quanto está minha asa?”* e ele responde com o nome do setup e o valor da garagem |
+| 🪟 | O programa **abre maximizado** |
+
+<p align="center"><img src="docs/img/previa-tela-jogo.png" alt="Prévia da tela do jogo com os overlays" width="95%"></p>
+<p align="center"><sub>👀 Prévia da tela do jogo, com pilotos de exemplo: arraste os overlays e veja como fica antes de entrar na pista</sub></p>
+
+### 🛠️ Pronto, falta confirmar na pista
+
+| | Novidade |
+|---|---|
+| 🎯 | **Trail braking na telemetria**: em cada curva, quantos metros você leva o freio enquanto vira o volante. Pergunte ao chefe *“como está meu trail braking?”* |
+| 📋 | **Lista de mudanças de setup** aparece também com o carro parado no box, e vai marcando ✅ conforme você muda na garagem |
+| 🔒 | **Trava do chat**: o chefe só escreve no chat do jogo quando você pede para mandar mensagem. A resposta para você é sempre pelo rádio |
+| 🪶 | **Versão mais leve**: as janelas dos overlays dividem no máximo 2 processos do navegador interno, e os dados da corrida são montados uma vez para todos |
+
+### 💻 Quanto ele pesa no computador
+
+Medimos com o **iRacing rodando** e **todos os overlays ligados**, numa corrida de verdade, em 25/12/2026 às 10h10. Isso foi **antes** da versão mais leve. A nova medição sai na próxima atualização.
+
+**PC do teste:** AMD Ryzen 7 5700X (8 núcleos, 16 threads) · NVIDIA RTX 3060 · placa-mãe Gigabyte B550M AORUS ELITE · 32 GB de RAM · Windows 11 Pro · monitor ultrawide 3440×1440.
+
+| Medido | Sim Race Professor | iRacing |
+|---|---|---|
+| 🎮 Placa de vídeo | **0,2%** | 59% |
+| 🧠 Processador (dos 16 threads) | **cerca de 5%** | cerca de 25% |
+| 💾 Memória RAM | **1,25 GB** | 3,7 GB |
+
+**Como medimos:** pelos contadores do próprio Windows, somando todos os processos do programa (a janela principal e as janelas dos overlays), durante uns 2 minutos de corrida. A memória ficou estável o tempo todo.
+
+**O que isso quer dizer, sem exagero:**
+- ✅ Na placa de vídeo ele quase não pesa, então não deve tirar FPS do jogo.
+- ⚠️ A memória é o ponto mais alto. Num PC com **16 GB** sobra espaço. Num PC com **8 GB**, junto com o jogo, pode ficar apertado. É por isso que fizemos a versão mais leve.
+- 📐 *Estimativa, não medido:* num processador de 4 núcleos, os 5% podem virar uns 15 a 20%. Ainda não testamos em PCs mais fracos nem com placas de vídeo AMD. Se você tem um desses, conta para a gente pelo e-mail lá em cima! 🙏
+
+---
+
+## 🆕 Novidades anteriores (dezembro 2026) · testado de verdade na pista 🏁
 
 > Dia de testes no cockpit com **Automobilista 2** ✅ e **Assetto Corsa Competizione** ✅. Tudo que deu problema na pista virou correção na hora.
 
@@ -61,7 +111,8 @@
 
 ## 📑 Índice
 
-- [🆕 Novidades](#-novidades-dezembro-2026--testado-de-verdade-na-pista-)
+- [🎄 Atualização de Natal (25/12/2026)](#-atualização-de-natal--25122026-)
+- [🆕 Novidades anteriores](#-novidades-anteriores-dezembro-2026--testado-de-verdade-na-pista-)
 - [✨ O que ele faz](#-o-que-ele-faz)
 - [🎮 Simuladores suportados](#-simuladores-suportados)
 - [🚧 Download](#-download)

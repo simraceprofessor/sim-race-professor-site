@@ -57,7 +57,7 @@ Estas são as funções disponíveis no iRacing. O programa ainda está em desen
 ### 🔧 Engenheiro de setup
 
 - Conte um ou vários problemas do carro e ele sugere as mudanças
-- BMW M4 GT3 EVO e Porsche 911 GT3 Cup (992.2): grava um setup novo na garagem, sem apagar o seu. Só parte dos ajustes (BMW: asa, barras, amortecedor lento, diferencial e balanço de freio; Porsche: asa e barras)
+- Em alguns carros, grava um setup novo na garagem (parte dos ajustes), sem apagar o seu
 - Nos outros carros e ajustes, ele diz o que mudar e marca ✓ quando você muda na garagem
 - Lê o setup carregado e avisa sozinho o que o carro está fazendo depois de algumas voltas
 - Vídeos curtos explicando cada ajuste
@@ -184,7 +184,7 @@ Medimos com o **iRacing rodando** e **todos os overlays ligados**, numa corrida 
 |---|---|
 | 📈 **Telemetria** | Pega a sua melhor volta e mostra, curva por curva, onde você ganhou ⏫ e onde perdeu ⏬ tempo, com mapa da pista e replay ▶️ |
 | 📻 **Chefe no rádio** | Aperte um botão no volante 🎮 e converse: *“chefe, põe 30 litros e não troca os pneus”*, *“como estão meus pneus?”*, *“quanto o da frente está virando?”* |
-| 🔧 **Engenheiro de setup** | Diga *“o carro sai de traseira na saída da curva”* e ele explica o porquê e sugere até 3 mudanças. Na ACC, no LMU e em dois carros do iRacing (BMW M4 GT3 EVO e Porsche Cup 992.2, parte dos ajustes) ele **grava o setup pronto** 💾 |
+| 🔧 **Engenheiro de setup** | Diga *“o carro sai de traseira na saída da curva”* e ele explica o porquê e sugere até 3 mudanças. Na ACC, no LMU e em alguns carros do iRacing (parte dos ajustes) ele **grava o setup pronto** 💾 |
 | 🎬 **Vídeos de setup** | 87 vídeos curtos com um carrinho de brinquedo 🚗 e desenhos das peças: o que é cada ajuste e o que ele muda no carro, em todos os simuladores |
 | ⏱️ **Estratégia de endurance** | Calcula quanto combustível falta, quanto pôr em cada parada e a melhor volta para parar, de olho em quem já foi ao box |
 | 🖥️ **Overlays** | Classificação, relativo, delta, combustível e a lista de mudanças de setup por cima do jogo |
@@ -198,7 +198,7 @@ Escolha o jogo na tela **Início** ou deixe no modo **🤖 Automático**: o prog
 
 | Simulador | 📈 Telemetria | 🗺️ Mapa | 📻 Chefe | ⛽ Pit pelo rádio | 🔧 Setup | 🖥️ Overlays |
 |---|:---:|:---:|:---:|:---:|---|---|
-| 🔵 **iRacing** | ✅ | ✅ GPS do `.ibt` | ✅ | ✅ o chefe programa sozinho | 💾 Grava no BMW M4 GT3 EVO e Porsche Cup 992.2 (parte dos ajustes); nos outros, explica e marca ✓ | 🏅 Com licença, SR e iRating |
+| 🔵 **iRacing** | ✅ | ✅ GPS do `.ibt` | ✅ | ✅ o chefe programa sozinho | 💾 Grava em alguns carros (parte dos ajustes); nos outros, explica e marca ✓ | 🏅 Com licença, SR e iRating |
 | 🔴 **Assetto Corsa Competizione** | ✅ | ✅ | ✅ | ✅ combustível no MFD, conferido | 💾 **Grava setup novo com o seu nome** | ✅ Posição, gaps e melhor volta |
 | 🟣 **Le Mans Ultimate** | ✅ | ✅ | ✅ | ✅ energia/combustível e pneus | 💾 **Grava setup novo com o seu nome** | ✅ Com o nome dos rivais |
 | 🟡 **Automobilista 2** | ✅ | ✅ | ✅ | ✅ combustível no ICM | 💡 Explica o que mudar | ✅ Posição, gaps e melhor volta |
@@ -355,7 +355,7 @@ Aperte o botão no volante 🎮 e fale **do seu jeito**. Não existe frase decor
 2. 🧠 Ele explica **o que está acontecendo**, em português claro
 3. 🛠️ Sugere **no máximo três mudanças**, da mais segura para a mais forte, cada uma com o porquê
 4. 🚗 Um desenho do carro mostra **onde fica cada peça**
-5. 💾 Na ACC, no LMU e nos dois carros do iRacing acima: escreva um nome, clique em **Salvar no jogo** e o setup novo aparece na garagem!
+5. 💾 Na ACC, no LMU e em alguns carros do iRacing: escreva um nome, clique em **Salvar no jogo** e o setup novo aparece na garagem!
 
 **Sintomas que ele entende** (e qualquer outro jeito de dizer):
 
@@ -368,7 +368,7 @@ Aperte o botão no volante 🎮 e fale **do seu jeito**. Não existe frase decor
 
 | Simulador | Como o setup chega no carro |
 |---|---|
-| 🔵 iRacing | 📋 Lê o setup ao vivo, mostra a ficha igual à garagem e marca ✓ em cada campo que você acertar . No BMW M4 GT3 EVO e no Porsche Cup 992.2 também grava um `.sto` novo com parte dos ajustes, sem apagar o seu |
+| 🔵 iRacing | 📋 Lê o setup ao vivo, mostra a ficha igual à garagem e marca ✓ em cada campo que você acertar. Em alguns carros também grava um `.sto` novo com parte dos ajustes, sem apagar o seu |
 | 🔴 ACC | 💾 Você escolhe o setup de partida, ele cria um **arquivo novo** com as mudanças e o nome que você deu. O original fica intacto ✅ |
 | 🟣 LMU | 💾 Igual à ACC: setup novo `.svm` na pasta da pista |
 | 🟡 AMS2 / 🟢 AC EVO | 💡 O arquivo desses jogos é fechado, então ele explica o que mudar e você ajusta na garagem |

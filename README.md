@@ -33,7 +33,7 @@
 
 ---
 
-## 🔵 O iRacing já funciona
+## 🔵 O iRacing está 100%
 
 Estas são as funções disponíveis no iRacing. O programa ainda está em desenvolvimento e **ainda não tem download**.
 
@@ -154,7 +154,7 @@ Medimos com o **iRacing rodando** e **todos os overlays ligados**, numa corrida 
 
 ## 📑 Índice
 
-- [🔵 O iRacing já funciona](#-o-iracing-já-funciona)
+- [🔵 O iRacing está 100%](#-o-iracing-está-100)
 - [🎄 Atualização de Natal (25/12/2026)](#-atualização-de-natal--25122026-)
 - [🆕 Novidades anteriores](#-novidades-anteriores-dezembro-2026--testado-de-verdade-na-pista-)
 - [✨ O que ele faz](#-o-que-ele-faz)
@@ -219,7 +219,7 @@ Escolha o jogo na tela **Início** ou deixe no modo **🤖 Automático**: o prog
 |---|---|---|
 | 🟡 Automobilista 2 | 95% | ✅ aprovado |
 | 🔴 Assetto Corsa Competizione | 90% | ✅ aprovado (falta pneu de chuva automático) |
-| 🔵 iRacing | — | ✅ funciona |
+| 🔵 iRacing | 100% | ✅ funciona |
 | 🟣 Le Mans Ultimate | 65% | 🔜 próximo |
 | 🟢 Assetto Corsa EVO | 55% | 🔜 próximo |
 | 📦 Instalador | 0% | ⏳ depois dos testes |
